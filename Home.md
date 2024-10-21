@@ -4,9 +4,9 @@ Aqui apresentaremos os guias necessários para configurar e customizar a aplica�
 
 ## Configurações Obrigatórias
 
-- Aplicação
-- Discord
-- Google Drive
+- [Aplicação](https://github.com/igorquintaes/BotDeScans/wiki/1.-Configura%C3%A7%C3%B5es-Obrigat%C3%B3rias#aplica%C3%A7%C3%A3o)
+- [Discord](https://github.com/igorquintaes/BotDeScans/wiki/1.-Configura%C3%A7%C3%B5es-Obrigat%C3%B3rias#discord)
+- [Google Drive](https://github.com/igorquintaes/BotDeScans/wiki/1.-Configura%C3%A7%C3%B5es-Obrigat%C3%B3rias#google-drive)
 
 ## Configurações Opcionais
 
