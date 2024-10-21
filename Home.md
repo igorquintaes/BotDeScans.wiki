@@ -16,11 +16,16 @@ Aqui apresentaremos os guias necessários para configurar e customizar a aplica�
 - [Tsuki Mangás](https://github.com/igorquintaes/BotDeScans/wiki/2.-Configura%C3%A7%C3%B5es-Opcionais#tsuki-mang%C3%A1s)
 - [Blogger](https://github.com/igorquintaes/BotDeScans/wiki/2.-Configura%C3%A7%C3%B5es-Opcionais#blogger)
 
-## Como Utilizar
+## Comandos
 
-- [Validações](https://github.com/igorquintaes/BotDeScans/wiki/3.-Como-Utilizar#valida%C3%A7%C3%B5es)
-- [Publicações](https://github.com/igorquintaes/BotDeScans/wiki/3.-Como-Utilizar#publica%C3%A7%C3%B5es)
-- [Demais Ferramentas](https://github.com/igorquintaes/BotDeScans/wiki/3.-Como-Utilizar#demais-ferramentas)
+- [/googledrive verify-url](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#googledrive-verify-url)
+- [/publish](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#publish)
+- [/google-drive grant-data-access](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-grant-data-access)
+- [/google-drive revoke-data-access](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-revoke-data-access)
+- [/google-drive delete-file](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-delete-file)
+- [/google drive data-usage](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-data-usage)
+- [/google drive debug download-files](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-debug-download-files)
+- [/google drive debug upload-files](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-debug-upload-files)
 
 ## Planos futuros
 
