@@ -18,8 +18,9 @@ Aqui apresentaremos os guias necessários para configurar e customizar a aplica�
 
 ## Como Utilizar
 
-- Publicações
-- Validações
+- [Validações](https://github.com/igorquintaes/BotDeScans/wiki/3.-Como-Utilizar#valida%C3%A7%C3%B5es)
+- [Publicações](https://github.com/igorquintaes/BotDeScans/wiki/3.-Como-Utilizar#publica%C3%A7%C3%B5es)
+- [Demais Ferramentas](https://github.com/igorquintaes/BotDeScans/wiki/3.-Como-Utilizar#demais-ferramentas)
 
 ## Planos futuros
 
