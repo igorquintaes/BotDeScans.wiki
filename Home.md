@@ -10,11 +10,11 @@ Aqui apresentaremos os guias necessários para configurar e customizar a aplica�
 
 ## Configurações Opcionais
 
-- Mega
-- Box
-- MangaDex
-- Tsuki Mangás
-- Blogger
+- [Mega](https://github.com/igorquintaes/BotDeScans/wiki/2.-Configura%C3%A7%C3%B5es-Opcionais#mega)
+- [Box](https://github.com/igorquintaes/BotDeScans/wiki/2.-Configura%C3%A7%C3%B5es-Opcionais#box)
+- [MangaDex](https://github.com/igorquintaes/BotDeScans/wiki/2.-Configura%C3%A7%C3%B5es-Opcionais#mangadex)
+- [Tsuki Mangás](https://github.com/igorquintaes/BotDeScans/wiki/2.-Configura%C3%A7%C3%B5es-Opcionais#tsuki-mang%C3%A1s)
+- [Blogger](https://github.com/igorquintaes/BotDeScans/wiki/2.-Configura%C3%A7%C3%B5es-Opcionais#blogger)
 
 ## Como Utilizar
 
