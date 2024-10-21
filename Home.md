@@ -2,6 +2,8 @@
 
 Aqui apresentaremos os guias necessários para configurar e customizar a aplicação. Alguns passos são obrigatórios para que o bot funcione corretamente, enquanto outros são opcionais e podem ser configurados e customizados de acordo com sua preferência. Sugiro realizar os passos em ordem, para não se confundir.
 
+Os passos e o executável são pensando em um sistema operacional Windows, usado na maioria dos computadores domésticos. O Bot de Scans também é compatível com Linux e Mac, logo mais teremos releases prontos para esses sistemas operacionais. Caso você seja um desenvolvedor, é possível compilar um executável você mesmo sem dificuldades, bastando acesso ao Nuget.
+
 ## Configurações Obrigatórias
 
 - [Aplicação](https://github.com/igorquintaes/BotDeScans/wiki/1.-Configura%C3%A7%C3%B5es-Obrigat%C3%B3rias#aplica%C3%A7%C3%A3o)
