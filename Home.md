@@ -20,14 +20,14 @@ Os passos e o executável são pensando em um sistema operacional Windows, usado
 
 ## Comandos
 
-- [/googledrive verify-url](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#googledrive-verify-url)
 - [/publish](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#publish)
-- [/google-drive grant-data-access](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-grant-data-access)
-- [/google-drive revoke-data-access](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-revoke-data-access)
-- [/google-drive delete-file](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-delete-file)
-- [/google drive data-usage](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-data-usage)
-- [/google drive debug download-files](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-debug-download-files)
-- [/google drive debug upload-files](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#google-drive-debug-upload-files)
+- [/googledrive verify-url](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#googledrive-verify-url)
+- [/googledrive grant-data-access](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#googledrive-grant-data-access)
+- [/googledrive revoke-data-access](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#googledrive-revoke-data-access)
+- [/googledrive delete-file](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#googledrive-delete-file)
+- [/googledrive data-usage](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#googledrive-data-usage)
+- [/googledrive debug download-files](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#googledrive-debug-download-files)
+- [/googledrive debug upload-files](https://github.com/igorquintaes/BotDeScans/wiki/3.-Comandos#googledrive-debug-upload-files)
 
 ## Planos futuros
 
